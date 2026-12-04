@@ -11,3 +11,6 @@ aray babai annaam tindama..!
 
 
 aray pulka babai pulka tindama or swarma tindama..?
+
+
+aray puski e rojuki naku eppatike nidra vasthnadi nvu bava na vall e chaduvulu

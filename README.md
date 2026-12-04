@@ -8,3 +8,6 @@ I am learning tech skills from the greast person in the world but he seems like 
 aray babai annaam tindama..!
 
 
+
+
+aray pulka babai pulka tindama or swarma tindama..?

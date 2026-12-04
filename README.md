@@ -1,1 +1,4 @@
 # MY_Tech_Skills_all
+
+
+I am learning tech skills from the greast person in the world but he seems like picchi puku
